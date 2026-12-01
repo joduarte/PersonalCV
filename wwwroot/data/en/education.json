@@ -1,0 +1,18 @@
+{
+  "degrees": [
+    { "title": "Postgraduate Degree in Business Management", "institution": "Estácio", "period": "2018–2019" },
+    { "title": "IT Management", "institution": "Estácio", "period": "2014–2017" },
+    { "title": "Data Processing Technician", "institution": "Colégio Elias Maas", "period": "1996–1998" }
+  ],
+  "certifications": [
+    "Scrum Foundation Professional Certificate",
+    "Scrum Product Owner",
+    "Agile Work Management: Reports with Agile Charts and Boards",
+    "Scrum",
+    "Scaled Agile"
+  ],
+  "languages": [
+    { "name": "Portuguese", "level": "Native" },
+    { "name": "English", "level": "B1, intermediate" }
+  ]
+}

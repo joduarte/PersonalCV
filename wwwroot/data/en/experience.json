@@ -1,0 +1,81 @@
+[
+  {
+    "company": "MindSource",
+    "role": "Specialist Consultant, Senior .NET Developer and Tech Lead",
+    "period": "Apr 2020 – Present",
+    "location": "Porto, Portugal",
+    "current": true,
+    "summary": "Financial-sector projects: development, modernization and evolution of .NET and OutSystems solutions, from requirements gathering to deployment and support.",
+    "highlights": [
+      "Backend development with C# and .NET 10: REST APIs, Minimal APIs and backend services.",
+      "Design and evolution of scalable, distributed architectures using Clean Architecture, and modernization of legacy applications.",
+      "System, API and service integration with Microsoft Azure, SQL Server and Oracle.",
+      "Performance analysis and optimization, troubleshooting and resolution of complex technical problems.",
+      "Code reviews, technical mentoring and definition of good practices for quality and maintainability.",
+      "CI/CD pipelines with Jenkins and GitLab; Git and RTC.",
+      "GitHub Copilot and Claude to support implementation, refactoring, code analysis, debugging and test creation.",
+      "Scrum Master in parallel: Agile ceremonies, support for Product Owners and stakeholders, continuous improvement."
+    ],
+    "technologies": ["C#", ".NET 10", ".NET Core", "ASP.NET Core", "REST APIs", "Minimal APIs", "Blazor", "OutSystems", "Azure", "SQL Server", "Oracle", "Clean Architecture", "Jenkins", "GitLab", "Git", "RTC", "Quartz.NET", "GitHub Copilot", "Claude", "Scrum"]
+  },
+  {
+    "company": "Armis Group",
+    "role": "Technical Lead",
+    "period": "Jun 2019 – Apr 2020",
+    "location": "Porto, Portugal",
+    "current": false,
+    "summary": "Created and structured the software testing area, with processes, standards, documentation and practices to improve delivery quality.",
+    "highlights": [
+      "Team leadership and organization, scheduling and project follow-up.",
+      "Structured QA processes and testing practices, including automation and performance testing.",
+      "Promoted code quality, automation and predictability across development and testing."
+    ],
+    "technologies": ["C#", ".NET", "Visual Studio", "Selenium", "SonarQube", "Jenkins", "SQL Server", "JMeter"]
+  },
+  {
+    "company": "Grupo OMINT",
+    "role": "Project Leader and Scrum Master",
+    "period": "Jan 2015 – Mar 2019",
+    "location": "São Paulo, Brazil",
+    "current": false,
+    "summary": "Led software projects from planning to delivery, coordinating multidisciplinary teams in Agile environments.",
+    "highlights": [
+      "Project planning, sprint organization, backlog management and Scrum ceremony facilitation.",
+      "Alignment between development teams, Product Owners, stakeholders and business areas.",
+      "Delivery coordination, impediment removal and continuous improvement.",
+      "Combined the Scrum Master and Product Owner roles on smaller projects.",
+      "Took part in defining solution architecture, server infrastructure, application environments and databases."
+    ],
+    "technologies": ["Scrum", "Agile", "Backlog management", "Solution architecture"]
+  },
+  {
+    "company": "Grupo OMINT",
+    "role": "Senior Developer Analyst, .NET, C# and Systems Integration",
+    "period": "May 2007 – Jan 2015",
+    "location": "São Paulo, Brazil",
+    "current": false,
+    "summary": "Development and evolution of enterprise solutions, with a strong focus on backend, systems integration, databases and technical definition.",
+    "highlights": [
+      "Requirements analysis, technical definition and development with C#, .NET Framework (1.1 to 4.7) and .NET Core (1 and 2.1).",
+      "ASP.NET MVC, Web Forms, Windows Forms, Windows Services, JavaScript and jQuery.",
+      "Implementation and integration of APIs, WCF and Web Services; Entity Framework and Dapper.",
+      "SQL Server, Azure and Google services in the evolution and integration of systems.",
+      "Reporting and data analysis with Power BI, Crystal Reports and SQL Server Reporting Services (SSRS)."
+    ],
+    "technologies": ["C#", ".NET", ".NET Core", "ASP.NET MVC", "SQL Server", "Entity Framework", "Dapper", "WCF", "Web Services", "Azure", "Power BI", "SSRS", "Crystal Reports", "JavaScript", "jQuery", "Git"]
+  },
+  {
+    "company": "eCorp",
+    "role": "Systems Developer",
+    "period": "Jan 2005 – May 2007",
+    "location": "São Paulo, Brazil",
+    "current": false,
+    "summary": "Development and maintenance of enterprise .NET applications, with database and cross-system integration.",
+    "highlights": [
+      "Sales and advertising system for RBS (Globo RS), built with ASP.NET Web Forms and .NET Framework 1.1.",
+      "Backend development in C# and integration with SQL Server.",
+      "System integrations with Microsoft BizTalk Server 2003."
+    ],
+    "technologies": ["C#", ".NET Framework 1.1", "ASP.NET Web Forms", "SQL Server", "BizTalk Server 2003", "HTML"]
+  }
+]

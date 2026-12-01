@@ -1,0 +1,32 @@
+@page "/skills"
+@inherits LocalizedComponentBase
+
+<PageTitle>@L["skills.title"]</PageTitle>
+
+<div class="page-enter">
+    <PageHeader Title="@L["skills.title"]" Subtitle="@L["skills.subtitle"]" />
+
+    @if (_groups is null)
+    {
+        <LoadingIndicator />
+    }
+    else
+    {
+        <div>
+            @foreach (var group in _groups)
+            {
+                <LedgerRow Label="@group.Category">
+                    <ChipList Items="group.Items" />
+                </LedgerRow>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    [Inject] private ICvRepository Cv { get; set; } = default!;
+
+    private IReadOnlyList<SkillGroup>? _groups;
+
+    protected override async Task LoadDataAsync() => _groups = await Cv.GetSkillsAsync();
+}

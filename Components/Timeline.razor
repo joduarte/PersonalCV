@@ -1,0 +1,12 @@
+<ol class="timeline">
+    @foreach (var entry in Items)
+    {
+        <TimelineItem @key="entry" Entry="entry" CurrentLabel="@CurrentLabel" DetailsLabel="@DetailsLabel" />
+    }
+</ol>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<ExperienceEntry> Items { get; set; } = [];
+    [Parameter] public string CurrentLabel { get; set; } = string.Empty;
+    [Parameter] public string DetailsLabel { get; set; } = string.Empty;
+}

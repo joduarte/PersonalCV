@@ -1,0 +1,4 @@
+.switcher { display: inline-flex; gap: .75rem; }
+button { border: 0; border-bottom: 2px solid transparent; background: none; color: var(--muted); font: inherit; font-weight: 600; padding: .35rem 0; cursor: pointer; transition: color .2s, border-color .2s; }
+button:hover { color: var(--ink); }
+button.active { color: var(--accent); border-bottom-color: var(--accent); }

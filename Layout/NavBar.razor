@@ -1,0 +1,27 @@
+@inherits LocalizedComponentBase
+
+<header class="navbar">
+    <div class="inner">
+        <NavLink class="brand" href="" Match="NavLinkMatch.All">@L["brand"]</NavLink>
+        <nav class="links" aria-label="Main">
+            @foreach (var item in Items)
+            {
+                <NavLink href="@item.Href" Match="@item.Match">@L[item.Key]</NavLink>
+            }
+        </nav>
+        <LanguageSwitcher />
+    </div>
+</header>
+
+@code {
+    // To add a page to the menu, add an entry here and a matching ui.json key.
+    private static readonly NavItem[] Items =
+    [
+        new("", "nav.home", NavLinkMatch.All),
+        new("experience", "nav.experience"),
+        new("skills", "nav.skills"),
+        new("education", "nav.education")
+    ];
+
+    private sealed record NavItem(string Href, string Key, NavLinkMatch Match = NavLinkMatch.Prefix);
+}

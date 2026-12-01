@@ -1,0 +1,50 @@
+@page "/education"
+@inherits LocalizedComponentBase
+
+<PageTitle>@L["education.title"]</PageTitle>
+
+<div class="page-enter">
+    <PageHeader Title="@L["education.title"]" Subtitle="@L["education.subtitle"]" />
+
+    @if (_data is null)
+    {
+        <LoadingIndicator />
+    }
+    else
+    {
+        <h2>@L["education.degrees"]</h2>
+        <div>
+            @foreach (var degree in _data.Degrees)
+            {
+                <LedgerRow Label="@degree.Period">
+                    <span class="title">@degree.Title</span>
+                    <span class="meta">@degree.Institution</span>
+                </LedgerRow>
+            }
+        </div>
+
+        <h2>@L["education.certifications"]</h2>
+        <div>
+            @foreach (var certification in _data.Certifications)
+            {
+                <LedgerRow Label="">@certification</LedgerRow>
+            }
+        </div>
+
+        <h2>@L["education.languages"]</h2>
+        <div>
+            @foreach (var language in _data.Languages)
+            {
+                <LedgerRow Label="@language.Name">@language.Level</LedgerRow>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    [Inject] private ICvRepository Cv { get; set; } = default!;
+
+    private EducationData? _data;
+
+    protected override async Task LoadDataAsync() => _data = await Cv.GetEducationAsync();
+}

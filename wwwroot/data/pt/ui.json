@@ -1,0 +1,23 @@
+{
+  "brand": "João Duarte",
+  "nav.home": "Início",
+  "nav.experience": "Carreira",
+  "nav.skills": "Competências",
+  "nav.education": "Formação",
+  "lang.label": "Idioma",
+  "home.cta": "Ver percurso profissional",
+  "experience.title": "Percurso profissional",
+  "experience.subtitle": "Mais de duas décadas de software, do desenvolvimento à liderança técnica.",
+  "experience.current": "Atual",
+  "experience.details": "Responsabilidades",
+  "skills.title": "Competências",
+  "skills.subtitle": "Tecnologias, práticas e ferramentas do dia a dia.",
+  "education.title": "Formação",
+  "education.subtitle": "Formação académica, certificações e idiomas.",
+  "education.degrees": "Formação académica",
+  "education.certifications": "Certificações e formação complementar",
+  "education.languages": "Idiomas",
+  "footer.text": "Feito com Blazor WebAssembly e .NET 10.",
+  "notfound.title": "Página não encontrada",
+  "notfound.back": "Voltar ao início"
+}

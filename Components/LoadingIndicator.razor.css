@@ -1,0 +1,2 @@
+.loader { width: 1.5rem; height: 1.5rem; margin: 3rem auto; border: 2px solid var(--rule); border-top-color: var(--accent); border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

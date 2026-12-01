@@ -1,0 +1,39 @@
+@page "/"
+@inherits LocalizedComponentBase
+
+<PageTitle>@_profile?.Name</PageTitle>
+
+@if (_profile is null)
+{
+    <LoadingIndicator />
+}
+else
+{
+    <div class="page-enter">
+        <section class="hero">
+            <h1>@_profile.Name</h1>
+            <p class="role">@_profile.Title</p>
+            <p class="location">@_profile.Location</p>
+            <p class="summary">@_profile.Summary</p>
+            <div class="actions">
+                <a class="button" href="experience">@L["home.cta"]</a>
+                <ContactLinks Email="@_profile.Email" LinkedIn="@_profile.LinkedIn" />
+            </div>
+        </section>
+
+        <section class="facts">
+            @foreach (var fact in _profile.Facts)
+            {
+                <LedgerRow Label="@fact.Label">@fact.Value</LedgerRow>
+            }
+        </section>
+    </div>
+}
+
+@code {
+    [Inject] private ICvRepository Cv { get; set; } = default!;
+
+    private Profile? _profile;
+
+    protected override async Task LoadDataAsync() => _profile = await Cv.GetProfileAsync();
+}

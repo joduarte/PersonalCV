@@ -1,0 +1,12 @@
+.navbar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.inner { width: min(920px, 100% - 2rem); margin-inline: auto; display: flex; align-items: center; gap: 1.5rem; min-height: 3.5rem; }
+.inner ::deep .brand { font-family: var(--font-display); font-style: italic; font-size: 1.2rem; color: var(--ink); text-decoration: none; margin-right: auto; }
+.links { display: flex; gap: 1.5rem; }
+.links ::deep a { color: var(--muted); text-decoration: none; padding-block: .35rem; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
+.links ::deep a:hover { color: var(--ink); }
+.links ::deep a.active { color: var(--ink); border-bottom-color: var(--accent); }
+
+@media (max-width: 700px) {
+    .inner { flex-wrap: wrap; gap: .25rem 1rem; padding-block: .5rem; }
+    .links { order: 3; width: 100%; overflow-x: auto; gap: 1.1rem; }
+}

@@ -1,0 +1,19 @@
+@inject IJSRuntime Js
+
+<Router AppAssembly="typeof(App).Assembly" OnNavigateAsync="OnNavigateAsync">
+    <Found Context="routeData">
+        <RouteView RouteData="routeData" DefaultLayout="typeof(MainLayout)" />
+        <FocusOnNavigate RouteData="routeData" Selector="h1" />
+    </Found>
+    <NotFound>
+        <LayoutView Layout="typeof(MainLayout)">
+            <NotFoundPage />
+        </LayoutView>
+    </NotFound>
+</Router>
+
+@code {
+    // Fades the current page out before the router swaps in the next one.
+    private Task OnNavigateAsync(NavigationContext context) =>
+        Js.InvokeVoidAsync("pageTransition.leave").AsTask();
+}

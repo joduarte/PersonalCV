@@ -1,0 +1,23 @@
+{
+  "brand": "João Duarte",
+  "nav.home": "Home",
+  "nav.experience": "Career",
+  "nav.skills": "Skills",
+  "nav.education": "Education",
+  "lang.label": "Language",
+  "home.cta": "View career timeline",
+  "experience.title": "Career",
+  "experience.subtitle": "Over two decades of software, from hands-on development to technical leadership.",
+  "experience.current": "Current",
+  "experience.details": "Responsibilities",
+  "skills.title": "Skills",
+  "skills.subtitle": "Technologies, practices and tools I work with every day.",
+  "education.title": "Education",
+  "education.subtitle": "Academic background, certifications and languages.",
+  "education.degrees": "Academic background",
+  "education.certifications": "Certifications and further training",
+  "education.languages": "Languages",
+  "footer.text": "Built with Blazor WebAssembly and .NET 10.",
+  "notfound.title": "Page not found",
+  "notfound.back": "Back to home"
+}

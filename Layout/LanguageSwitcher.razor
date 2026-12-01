@@ -1,0 +1,10 @@
+@inherits LocalizedComponentBase
+
+<div class="switcher" role="group" aria-label="@L["lang.label"]">
+    @foreach (var lang in Language.Supported)
+    {
+        <button type="button" class="@(lang == Language.Current ? "active" : null)" @onclick="() => Language.SetAsync(lang)">
+            @lang.ToUpperInvariant()
+        </button>
+    }
+</div>

@@ -1,0 +1,31 @@
+<li class="entry @(Entry.Current ? "entry--current" : null)">
+    <div class="period">
+        <span>@Entry.Period</span>
+        @if (Entry.Current)
+        {
+            <span class="stamp">@CurrentLabel</span>
+        }
+    </div>
+    <div class="rail" aria-hidden="true"></div>
+    <article class="body">
+        <h3>@Entry.Role</h3>
+        <p class="company">@Entry.Company, @Entry.Location</p>
+        <p class="summary">@Entry.Summary</p>
+        <details open="@Entry.Current">
+            <summary>@DetailsLabel</summary>
+            <ul class="highlights">
+                @foreach (var highlight in Entry.Highlights)
+                {
+                    <li>@highlight</li>
+                }
+            </ul>
+        </details>
+        <ChipList Items="Entry.Technologies" />
+    </article>
+</li>
+
+@code {
+    [Parameter, EditorRequired] public ExperienceEntry Entry { get; set; } = default!;
+    [Parameter] public string CurrentLabel { get; set; } = string.Empty;
+    [Parameter] public string DetailsLabel { get; set; } = string.Empty;
+}

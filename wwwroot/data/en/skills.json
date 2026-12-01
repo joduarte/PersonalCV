@@ -1,0 +1,8 @@
+[
+  { "category": "Development", "items": ["C#", ".NET 10", ".NET Core", ".NET Framework", "ASP.NET", "REST APIs", "Minimal APIs", "Blazor"] },
+  { "category": "Architecture and integration", "items": ["Clean Architecture", "Microservices", "Distributed systems", "Systems integration", "WCF", "Web Services"] },
+  { "category": "Cloud and platforms", "items": ["Microsoft Azure", "OutSystems", "AWS"] },
+  { "category": "Data", "items": ["SQL Server", "Oracle", "Entity Framework", "Dapper", "DAL"] },
+  { "category": "DevOps and quality", "items": ["CI/CD", "Jenkins", "GitLab", "Git", "RTC", "Automated testing", "SonarQube", "Selenium", "JMeter"] },
+  { "category": "Tools and methods", "items": ["Quartz.NET", "GitHub Copilot", "Claude", "Agile", "Scrum"] }
+]

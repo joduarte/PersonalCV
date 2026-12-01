@@ -1,0 +1,25 @@
+@page "/experience"
+@inherits LocalizedComponentBase
+
+<PageTitle>@L["experience.title"]</PageTitle>
+
+<div class="page-enter">
+    <PageHeader Title="@L["experience.title"]" Subtitle="@L["experience.subtitle"]" />
+
+    @if (_entries is null)
+    {
+        <LoadingIndicator />
+    }
+    else
+    {
+        <Timeline Items="_entries" CurrentLabel="@L["experience.current"]" DetailsLabel="@L["experience.details"]" />
+    }
+</div>
+
+@code {
+    [Inject] private ICvRepository Cv { get; set; } = default!;
+
+    private IReadOnlyList<ExperienceEntry>? _entries;
+
+    protected override async Task LoadDataAsync() => _entries = await Cv.GetExperienceAsync();
+}

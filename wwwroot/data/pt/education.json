@@ -1,0 +1,18 @@
+{
+  "degrees": [
+    { "title": "Pós-Graduação em Gestão Empresarial", "institution": "Estácio", "period": "2018–2019" },
+    { "title": "Gestão de TI", "institution": "Estácio", "period": "2014–2017" },
+    { "title": "Técnico em Processamento de Dados", "institution": "Colégio Elias Maas", "period": "1996–1998" }
+  ],
+  "certifications": [
+    "Scrum Foundation Professional Certificate",
+    "Scrum Product Owner",
+    "Gestão Ágil no Trabalho: Relatórios com Gráficos e Quadros Ágeis",
+    "Scrum",
+    "Scaled Agile"
+  ],
+  "languages": [
+    { "name": "Português", "level": "Nativo" },
+    { "name": "Inglês", "level": "B1, intermediário" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "João Otávio Duarte",
+  "title": "Senior .NET Engineer e Tech Lead",
+  "location": "Vila Nova de Gaia, Porto, Portugal",
+  "email": "djoao@live.com",
+  "linkedIn": "https://www.linkedin.com/in/djoao",
+  "summary": "Mais de 20 anos em desenvolvimento de software, arquitetura de soluções, integração de sistemas e liderança técnica. Atualmente Consultor Especialista na MindSource, em projetos do setor financeiro, com atuação hands-on em C#, .NET e OutSystems. Utilizo IA generativa (GitHub Copilot e Claude) como apoio ao desenvolvimento, sempre com revisão e validação técnica.",
+  "facts": [
+    { "label": "Experiência", "value": "Mais de 20 anos em desenvolvimento de software" },
+    { "label": "Stack", "value": "C# e .NET, das versões legadas ao .NET 10" },
+    { "label": "Setor", "value": "Financeiro" },
+    { "label": "Foco", "value": "Backend, APIs REST, arquitetura distribuída, Clean Architecture e liderança técnica" }
+  ]
+}
